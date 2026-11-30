@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>Kết nối Bizora Video Studio</title>
+  <link rel="icon" type="image/svg+xml" href="../../../assets/logo.svg?v=20261126b">
+  <link rel="stylesheet" href="../../../styles.css?v=20261127a">
+  <style>
+    .oauth-relay-wrap {
+      min-block-size: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1rem;
+    }
+
+    .oauth-relay-card {
+      max-inline-size: 32rem;
+      inline-size: 100%;
+      padding: 2rem;
+      border-radius: 1.25rem;
+      background: var(--bg-surface, #0c1220);
+      border: 1px solid var(--border-strong, rgba(255, 255, 255, 0.12));
+      text-align: center;
+    }
+
+    .oauth-relay-title {
+      margin: 0 0 0.75rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .oauth-relay-status {
+      margin: 0;
+      color: var(--text-secondary, #b5c0d4);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main class="oauth-relay-wrap">
+    <section class="oauth-relay-card" aria-live="polite">
+      <h1 class="oauth-relay-title">Bizora Video Studio</h1>
+      <p id="oauth-relay-status" class="oauth-relay-status">
+        Đang chuyển thông tin đăng nhập về ứng dụng Bizora trên máy tính...
+      </p>
+    </section>
+  </main>
+  <script src="./callback.js" defer></script>
+</body>
+</html>
