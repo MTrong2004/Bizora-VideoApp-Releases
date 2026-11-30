@@ -43,6 +43,20 @@
         lead: 'Chính sách hoàn tiền này giải thích quy trình hoàn tiền đối với các gói Credit của Bizora Video Studio, giao dịch bị trừ trùng và tác vụ AI đám mây gặp lỗi.',
         effective: 'Ngày hiệu lực: 30/11/2026'
       }
+    },
+    deletion: {
+      en: {
+        docTitle: 'Data Deletion & Access Revocation | Bizora Video Studio',
+        title: 'Data Deletion & Access Revocation',
+        lead: 'How to disconnect linked YouTube, TikTok, and Facebook channels, revoke OAuth permissions, and request deletion of your Bizora Video Studio account data.',
+        effective: 'Effective date: November 30, 2026'
+      },
+      vi: {
+        docTitle: 'Thu hồi quyền và xóa dữ liệu | Bizora Video Studio',
+        title: 'Thu hồi quyền và xóa dữ liệu',
+        lead: 'Hướng dẫn ngắt kết nối kênh YouTube, TikTok, Facebook, thu hồi quyền OAuth và yêu cầu xóa dữ liệu tài khoản trên Bizora Video Studio.',
+        effective: 'Ngày hiệu lực: 30/11/2026'
+      }
     }
   });
 
