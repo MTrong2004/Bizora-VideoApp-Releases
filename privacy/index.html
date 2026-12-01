@@ -24,276 +24,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261127a">
-  <style>
-    [hidden] {
-      display: none !important;
-    }
-
-    .privacy-shell {
-      padding-block: 7.5rem 5.5rem;
-    }
-
-    .privacy-hero {
-      max-inline-size: 52rem;
-      margin-inline: auto;
-      margin-block-end: 2.5rem;
-    }
-
-    .privacy-kicker-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-block-end: 1.25rem;
-    }
-
-    .privacy-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.3125rem 0.875rem;
-      border-radius: var(--radius-pill);
-      background: var(--accent-soft);
-      border: 1px solid var(--border-accent-soft);
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: var(--text-code);
-    }
-
-    .lang-switcher {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.25rem;
-      padding: 0.25rem;
-      border-radius: var(--radius-pill);
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-    }
-
-    .lang-btn {
-      position: relative;
-      min-block-size: 2.25rem;
-      padding: 0.375rem 0.9375rem;
-      border: 1px solid transparent;
-      border-radius: var(--radius-pill);
-      background: transparent;
-      color: var(--text-secondary);
-      font-size: 0.8125rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .lang-btn:hover {
-      color: var(--text-primary);
-    }
-
-    .lang-btn[aria-pressed="true"] {
-      background: var(--accent-soft);
-      border-color: var(--border-accent-soft);
-      color: var(--text-primary);
-    }
-
-    .lang-btn[aria-pressed="true"]::after {
-      content: "";
-      position: absolute;
-      inset-inline: 0.75rem;
-      inset-block-end: 0.2rem;
-      border-block-end: 2px solid var(--accent-primary);
-    }
-
-    .privacy-hero h1 {
-      margin: 0 0 1rem;
-      font-family: var(--font-display);
-      font-size: clamp(2.1rem, 1.35rem + 2.4vw, 3.25rem);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      color: var(--text-primary);
-      text-wrap: balance;
-    }
-
-    .privacy-lead {
-      margin: 0 0 1.25rem;
-      font-size: 1.0625rem;
-      font-weight: 300;
-      line-height: 1.7;
-      color: var(--text-strong);
-      text-wrap: pretty;
-    }
-
-    .privacy-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem 1.5rem;
-      font-family: var(--font-mono);
-      font-size: 0.8125rem;
-      color: var(--text-muted);
-    }
-
-    .privacy-summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-      gap: 1rem;
-      margin-block: 2rem 2.75rem;
-    }
-
-    .privacy-summary-card {
-      padding: 1.25rem 1.375rem;
-      border-radius: var(--radius-md);
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-    }
-
-    .privacy-summary-card h2 {
-      margin: 0 0 0.5rem;
-      font-family: var(--font-display);
-      font-size: 0.9375rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      text-wrap: balance;
-    }
-
-    .privacy-summary-card p {
-      margin: 0;
-      font-size: 0.875rem;
-      line-height: 1.6;
-      color: var(--text-secondary);
-      text-wrap: pretty;
-    }
-
-    .privacy-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 15.5rem) minmax(0, 1fr);
-      gap: 2.5rem;
-      align-items: start;
-      max-inline-size: 68rem;
-      margin-inline: auto;
-    }
-
-    .privacy-toc {
-      position: sticky;
-      inset-block-start: 6rem;
-      padding: 1.25rem;
-      border-radius: var(--radius-lg);
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-    }
-
-    .privacy-toc-title {
-      margin: 0 0 0.875rem;
-      font-family: var(--font-display);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent-primary);
-    }
-
-    .privacy-toc ol {
-      margin: 0;
-      padding-inline-start: 1.15rem;
-      display: grid;
-      gap: 0.55rem;
-    }
-
-    .privacy-toc a {
-      font-size: 0.84375rem;
-      color: var(--text-secondary);
-      text-decoration: none;
-    }
-
-    .privacy-toc a:hover {
-      color: var(--text-primary);
-      text-decoration: underline;
-    }
-
-    .privacy-article {
-      display: grid;
-      gap: 1.5rem;
-    }
-
-    .privacy-section {
-      padding: 1.75rem 2rem;
-      border-radius: var(--radius-lg);
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-    }
-
-    .privacy-section h2 {
-      margin: 0 0 0.875rem;
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      font-weight: 700;
-      line-height: 1.3;
-      color: var(--text-primary);
-      text-wrap: balance;
-    }
-
-    .privacy-section h3 {
-      margin: 1.25rem 0 0.5rem;
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text-strong);
-      text-wrap: balance;
-    }
-
-    .privacy-section p {
-      margin: 0 0 0.875rem;
-      font-size: 0.9375rem;
-      line-height: 1.72;
-      color: var(--text-secondary);
-      text-wrap: pretty;
-    }
-
-    .privacy-section p:last-child {
-      margin-block-end: 0;
-    }
-
-    .privacy-section ul {
-      margin: 0.5rem 0 0.875rem;
-      padding-inline-start: 1.25rem;
-      display: grid;
-      gap: 0.55rem;
-      color: var(--text-secondary);
-      font-size: 0.9375rem;
-      line-height: 1.68;
-    }
-
-    .privacy-section li strong {
-      color: var(--text-primary);
-    }
-
-    .privacy-section a {
-      color: var(--accent-primary);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .privacy-section a:hover {
-      text-decoration: underline;
-    }
-
-    @media (max-width: 56rem) {
-      .privacy-layout {
-        grid-template-columns: 1fr;
-      }
-
-      .privacy-toc {
-        position: static;
-      }
-
-      .privacy-section {
-        padding: 1.375rem 1.25rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="../styles.css?v=20261201a">
+  <link rel="stylesheet" href="../legal.css?v=20261201a">
 </head>
-<body>
-  <a class="skip-link" href="#privacy-title">Skip to privacy policy</a>
+<body data-legal-page="privacy">
+  <a class="skip-link" href="#legal-title">Skip to privacy policy</a>
 
   <div class="noir-bg" aria-hidden="true">
     <div class="noir-wash"></div>
@@ -317,9 +52,10 @@
 
       <div class="pill-links">
         <a href="../#pricing">Pricing</a>
-        <a href="./" aria-current="page">Privacy</a>
         <a href="../terms/">Terms</a>
+        <a href="./" aria-current="page">Privacy</a>
         <a href="../refund/">Refunds</a>
+        <a href="../data-deletion/">Data Deletion</a>
       </div>
 
       <div class="pill-actions">
@@ -334,62 +70,62 @@
     </nav>
   </header>
 
-  <main id="main-content" class="site-main privacy-shell">
+  <main id="main-content" class="site-main legal-shell">
     <div class="container">
-      <section class="privacy-hero">
-        <div class="privacy-kicker-row">
-          <span class="privacy-kicker">BIZORA VIDEO STUDIO · PRIVACY POLICY</span>
+      <section class="legal-hero">
+        <div class="legal-kicker-row">
+          <span class="legal-kicker">BIZORA VIDEO STUDIO · PRIVACY POLICY</span>
           <div class="lang-switcher" role="group" aria-label="Policy language">
-            <button type="button" class="lang-btn" id="btn-lang-en" data-policy-lang="en" aria-pressed="true">English</button>
-            <button type="button" class="lang-btn" id="btn-lang-vi" data-policy-lang="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" class="lang-btn" id="btn-lang-en" aria-pressed="true">English</button>
+            <button type="button" class="lang-btn" id="btn-lang-vi" aria-pressed="false">Tiếng Việt</button>
           </div>
         </div>
 
-        <h1 id="privacy-title" tabindex="-1">Privacy Policy</h1>
-        <p class="privacy-lead" id="privacy-lead-text">
+        <h1 id="legal-title" tabindex="-1">Privacy Policy</h1>
+        <p class="legal-lead" id="legal-lead-text">
           Bizora Video Studio is a Windows desktop application for AI video creation, dubbing, and publishing. This policy explains what stays on your device, what is processed when you use cloud features, and how you control your data.
         </p>
-        <div class="privacy-meta">
-          <span id="meta-effective">Effective date: November 27, 2026</span>
+        <div class="legal-meta">
+          <span id="meta-effective">Effective date: December 1, 2026</span>
           <span>Platform: Windows 10/11 (64-bit)</span>
-          <span>Website: https://videoai.bizora.com.vn/</span>
+          <span>Support: support@bizora.com.vn · Zalo 0564.193.283</span>
         </div>
 
-        <div class="privacy-summary-grid" id="summary-en">
-          <div class="privacy-summary-card">
+        <div class="legal-summary-grid" id="summary-en">
+          <div class="legal-summary-card">
             <h2>Local-First Media</h2>
             <p>Your projects, source videos, scripts, subtitles, and exported MP4 files remain on your Windows PC.</p>
           </div>
-          <div class="privacy-summary-card">
+          <div class="legal-summary-card">
             <h2>No Data Selling</h2>
             <p>We never sell personal information or share your content with third-party advertisers.</p>
           </div>
-          <div class="privacy-summary-card">
+          <div class="legal-summary-card">
             <h2>Explicit Cloud Requests</h2>
             <p>Only prompts or inputs required for AI, voiceover, auth, or publishing features you trigger are sent securely via HTTPS.</p>
           </div>
         </div>
 
-        <div class="privacy-summary-grid" id="summary-vi" hidden>
-          <div class="privacy-summary-card">
+        <div class="legal-summary-grid" id="summary-vi" hidden>
+          <div class="legal-summary-card">
             <h2>Xử lý cục bộ trên máy</h2>
             <p>Dự án, video nguồn, kịch bản, phụ đề và tệp MP4 xuất ra được lưu và xử lý ngay trên thiết bị Windows của bạn.</p>
           </div>
-          <div class="privacy-summary-card">
+          <div class="legal-summary-card">
             <h2>Không bán dữ liệu</h2>
             <p>Chúng tôi không bán dữ liệu cá nhân và không chia sẻ nội dung của bạn cho bên quảng cáo thứ ba.</p>
           </div>
-          <div class="privacy-summary-card">
+          <div class="legal-summary-card">
             <h2>Chỉ gửi khi bạn kích hoạt</h2>
             <p>Chỉ các prompt hoặc dữ liệu đầu vào cần cho tính năng AI, lồng tiếng, tài khoản hoặc đăng kênh do bạn bấm chạy mới được gửi qua HTTPS.</p>
           </div>
         </div>
       </section>
 
-      <!-- English Version (Default visible for Microsoft Store Certification & Global Users) -->
-      <div id="policy-en" class="privacy-layout" lang="en">
-        <nav class="privacy-toc" aria-label="English table of contents">
-          <p class="privacy-toc-title">Contents</p>
+      <!-- English Version -->
+      <div id="policy-en" class="legal-layout" lang="en">
+        <nav class="legal-toc" aria-label="English table of contents">
+          <p class="legal-toc-title">Contents</p>
           <ol>
             <li><a href="#en-scope">Overview &amp; Scope</a></li>
             <li><a href="#en-local">Local-First Processing</a></li>
@@ -402,8 +138,8 @@
           </ol>
         </nav>
 
-        <article class="privacy-article">
-          <section id="en-scope" class="privacy-section">
+        <article class="legal-article">
+          <section id="en-scope" class="legal-section">
             <h2>1. Overview &amp; Scope</h2>
             <p>
               This Privacy Policy applies to the <strong>Bizora Video Studio</strong> desktop application for Windows 10/11 (published by <strong>Bizora Studio</strong>) and its official website at <a href="https://videoai.bizora.com.vn/">https://videoai.bizora.com.vn/</a>.
@@ -413,7 +149,7 @@
             </p>
           </section>
 
-          <section id="en-local" class="privacy-section">
+          <section id="en-local" class="legal-section">
             <h2>2. Local-First Processing</h2>
             <p>
               Bizora Video Studio is architected as a local-first studio. Core media assembly, FFmpeg transcoding, subtitle burning, audio mixing, project state files, and exported MP4 videos are stored and executed directly on your Windows device.
@@ -423,15 +159,15 @@
             </p>
           </section>
 
-          <section id="en-collect" class="privacy-section">
+          <section id="en-collect" class="legal-section">
             <h2>3. Information We Collect</h2>
             <p>Depending on which features you choose to use, Bizora Video Studio processes the following categories of data:</p>
             <ul>
               <li>
-                <strong>Account &amp; Authentication Information:</strong> When you sign in (e.g., via email or Google sign-in powered by Supabase Auth), we collect your email address, account ID, display name, subscription/entitlement status, and credit balance to manage your workspace access.
+                <strong>Account &amp; Authentication Information:</strong> When you sign in (e.g., via email or Google sign-in powered by Supabase Auth), we collect your email address, account ID, display name, entitlement status, and credit balance to manage your workspace access.
               </li>
               <li>
-                <strong>Billing &amp; Credit Transactions:</strong> When you purchase credits, authorized third-party payment processors (such as PayOS for VND and authorized Merchant of Record partners for international cards/PayPal) handle the payment transaction. We receive and store transaction identifiers, purchased credit package details, status, and timestamps. We do not collect or store your bank password or full payment card number.
+                <strong>Billing &amp; Credit Transactions:</strong> When you purchase credits via PayOS (VietQR bank transfer in VND), we receive and store order codes, purchased credit package details, payment status, and timestamps. We never collect or store your banking credentials.
               </li>
               <li>
                 <strong>AI Content Safety Reports:</strong> When you submit an in-app "Report an Issue" form regarding AI-generated output, we store the report category, content type, description, and optional contact email so our team can review and address safety issues.
@@ -448,7 +184,7 @@
             </ul>
           </section>
 
-          <section id="en-use" class="privacy-section">
+          <section id="en-use" class="legal-section">
             <h2>4. How We Use Information</h2>
             <p>We use collected information strictly to:</p>
             <ul>
@@ -462,20 +198,20 @@
             </p>
           </section>
 
-          <section id="en-third-party" class="privacy-section">
+          <section id="en-third-party" class="legal-section">
             <h2>5. Third-Party Services</h2>
             <p>
               Certain optional or cloud-assisted features rely on third-party infrastructure governed by their own privacy policies:
             </p>
             <ul>
               <li><strong>Supabase:</strong> Authentication, user profile records, and credit ledger management.</li>
-              <li><strong>Payment Gateways (PayOS &amp; International MoR Partners):</strong> Processing credit top-up orders and verifying payment completion.</li>
+              <li><strong>PayOS (VietQR):</strong> Processing VND credit top-up orders and verifying bank transfer completion.</li>
               <li><strong>AI &amp; Media API Providers:</strong> Processing text prompts, audio synthesis, translation, or media generation when you explicitly run an AI job.</li>
               <li><strong>Connected Social Platforms (YouTube, TikTok, Facebook):</strong> Only when you explicitly authorize a channel connection and trigger a publish or analytics action. Your data is also subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>, <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en" target="_blank" rel="noopener noreferrer">TikTok Privacy Policy</a>, and <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a>.</li>
             </ul>
           </section>
 
-          <section id="en-security" class="privacy-section">
+          <section id="en-security" class="legal-section">
             <h2>6. Security, Retention &amp; Your Rights</h2>
             <p>
               All network communication with authentication, billing, and cloud media services uses HTTPS/TLS encryption. Local session credentials and cookies inside Bizora Video Studio are protected using encrypted local storage scoped to your Windows account.
@@ -483,34 +219,34 @@
             <p>You retain full control over your data:</p>
             <ul>
               <li><strong>Local Data:</strong> You can delete projects, media caches, and exported videos directly on your computer or uninstall the app at any time.</li>
-              <li><strong>Social Connections &amp; Revocation:</strong> Open <strong>Publishing &rarr; Liên kết kênh</strong> and click <strong>Gỡ kết nối và xóa dữ liệu</strong> to revoke OAuth access and remove local tokens, schedules, and history. You can also revoke access directly in <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>, TikTok security settings, or <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener noreferrer">Facebook Business Integrations</a>.</li>
+              <li><strong>Social Connections &amp; Revocation:</strong> Open <strong>Publishing &rarr; Channel Connections</strong> and click <strong>Disconnect and delete data</strong> to revoke OAuth access and remove local tokens, schedules, and history. You can also revoke access directly in <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>, TikTok security settings, or <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener noreferrer">Facebook Business Integrations</a>.</li>
               <li><strong>Data &amp; Account Deletion:</strong> See our <a href="../data-deletion/">Data Deletion &amp; Access Revocation</a> guide or email <a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a> to request deletion of server-side profile data. Account data is retained only as long as your account remains active or as required by applicable accounting/tax laws.</li>
             </ul>
           </section>
 
-          <section id="en-children" class="privacy-section">
+          <section id="en-children" class="legal-section">
             <h2>7. Children's Privacy</h2>
             <p>
               Bizora Video Studio is not directed to children under the age of 13 (or the minimum legal age in your jurisdiction), and we do not knowingly collect personal information from children.
             </p>
           </section>
 
-          <section id="en-contact" class="privacy-section">
+          <section id="en-contact" class="legal-section">
             <h2>8. Policy Updates &amp; Contact</h2>
             <p>
               We may update this Privacy Policy from time to time to reflect product improvements or legal requirements. Any changes will be posted on this page with an updated effective date.
             </p>
             <p>
-              For privacy questions, support, or account/data deletion requests, please email us at <a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a>.
+              For privacy questions, support, or account/data deletion requests, please email <a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a>, message Zalo <strong>0564.193.283</strong>, or use the in-app <strong>Report an Issue</strong> button.
             </p>
           </section>
         </article>
       </div>
 
-      <!-- Vietnamese Version (Toggleable) -->
-      <div id="policy-vi" class="privacy-layout" lang="vi" hidden>
-        <nav class="privacy-toc" aria-label="Mục lục tiếng Việt">
-          <p class="privacy-toc-title">Mục lục</p>
+      <!-- Vietnamese Version -->
+      <div id="policy-vi" class="legal-layout" lang="vi" hidden>
+        <nav class="legal-toc" aria-label="Mục lục tiếng Việt">
+          <p class="legal-toc-title">Mục lục</p>
           <ol>
             <li><a href="#vi-scope">Phạm vi áp dụng</a></li>
             <li><a href="#vi-local">Kiến trúc xử lý cục bộ</a></li>
@@ -523,8 +259,8 @@
           </ol>
         </nav>
 
-        <article class="privacy-article">
-          <section id="vi-scope" class="privacy-section">
+        <article class="legal-article">
+          <section id="vi-scope" class="legal-section">
             <h2>1. Phạm vi áp dụng</h2>
             <p>
               Chính sách bảo mật này áp dụng cho ứng dụng máy tính <strong>Bizora Video Studio</strong> trên Windows 10/11 (nhà phát hành <strong>Bizora Studio</strong>) và trang web chính thức tại <a href="https://videoai.bizora.com.vn/">https://videoai.bizora.com.vn/</a>.
@@ -534,7 +270,7 @@
             </p>
           </section>
 
-          <section id="vi-local" class="privacy-section">
+          <section id="vi-local" class="legal-section">
             <h2>2. Kiến trúc xử lý cục bộ</h2>
             <p>
               Bizora Video Studio hoạt động theo mô hình ưu tiên cục bộ (local-first). Quá trình dựng video bằng FFmpeg, gắn phụ đề, trộn âm thanh, lưu tệp dự án và xuất tệp MP4 đều được thực hiện trực tiếp trên máy tính Windows của bạn.
@@ -544,7 +280,7 @@
             </p>
           </section>
 
-          <section id="vi-collect" class="privacy-section">
+          <section id="vi-collect" class="legal-section">
             <h2>3. Thông tin được thu thập</h2>
             <p>Tùy thuộc vào tính năng bạn chủ động sử dụng, Bizora Video Studio có thể xử lý các nhóm thông tin sau:</p>
             <ul>
@@ -552,7 +288,7 @@
                 <strong>Thông tin tài khoản &amp; xác thực:</strong> Khi bạn đăng nhập (qua email hoặc Google thông qua Supabase Auth), hệ thống lưu địa chỉ email, mã định danh người dùng, tên hiển thị, gói quyền hạn và số dư credit.
               </li>
               <li>
-                <strong>Giao dịch nạp credit:</strong> Khi bạn mua credit qua cổng thanh toán tích hợp (như PayOS cho VND hoặc đối tác Merchant of Record cho thẻ quốc tế/PayPal), hệ thống chỉ lưu mã giao dịch, gói credit, trạng thái và thời gian thanh toán. Chúng tôi không thu thập hay lưu mật khẩu ngân hàng hoặc số thẻ đầy đủ.
+                <strong>Giao dịch nạp credit:</strong> Khi bạn mua credit qua cổng thanh toán PayOS (VietQR bằng VND), hệ thống chỉ lưu mã giao dịch, gói credit, trạng thái và thời gian thanh toán. Chúng tôi không thu thập hay lưu mật khẩu ngân hàng của bạn.
               </li>
               <li>
                 <strong>Báo cáo nội dung AI:</strong> Khi bạn gửi biểu mẫu "Báo cáo lỗi AI" trong ứng dụng, chúng tôi lưu lý do báo cáo, loại nội dung, mô tả và email liên hệ (nếu cung cấp) để kiểm tra và xử lý an toàn nội dung.
@@ -569,7 +305,7 @@
             </ul>
           </section>
 
-          <section id="vi-use" class="privacy-section">
+          <section id="vi-use" class="legal-section">
             <h2>4. Mục đích sử dụng</h2>
             <p>Thông tin thu thập chỉ được dùng để:</p>
             <ul>
@@ -583,18 +319,18 @@
             </p>
           </section>
 
-          <section id="vi-third-party" class="privacy-section">
+          <section id="vi-third-party" class="legal-section">
             <h2>5. Dịch vụ bên thứ ba</h2>
             <p>Một số tính năng tùy chọn sử dụng hạ tầng của đối tác bên thứ ba theo chính sách riêng của từng đơn vị:</p>
             <ul>
               <li><strong>Supabase:</strong> Xác thực đăng nhập, quản lý hồ sơ người dùng và lịch sử credit.</li>
-              <li><strong>Cổng thanh toán (PayOS &amp; Đối tác MoR quốc tế):</strong> Xử lý giao dịch nạp credit và xác nhận thanh toán.</li>
+              <li><strong>Cổng thanh toán PayOS (VietQR):</strong> Xử lý giao dịch nạp credit bằng VND và xác nhận chuyển khoản.</li>
               <li><strong>Nhà cung cấp AI &amp; Media API:</strong> Xử lý prompt, giọng đọc, dịch thuật hoặc tạo media khi bạn chủ động kích hoạt tác vụ.</li>
               <li><strong>Nền tảng mạng xã hội (YouTube, TikTok, Facebook):</strong> Chỉ tương tác khi bạn cấp quyền liên kết kênh và bấm đăng hoặc đồng bộ chỉ số. Dữ liệu trên nền tảng tuân theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>, <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của TikTok</a> và <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Meta</a>.</li>
             </ul>
           </section>
 
-          <section id="vi-security" class="privacy-section">
+          <section id="vi-security" class="legal-section">
             <h2>6. Bảo mật, lưu trữ &amp; quyền của bạn</h2>
             <p>
               Mọi kết nối tới dịch vụ xác thực, thanh toán và media API đều được mã hóa qua HTTPS/TLS. Cookie và thông tin phiên cục bộ trong ứng dụng được bảo vệ bằng lưu trữ cục bộ được mã hóa và phân quyền theo tài khoản Windows.
@@ -606,20 +342,20 @@
             </ul>
           </section>
 
-          <section id="vi-children" class="privacy-section">
+          <section id="vi-children" class="legal-section">
             <h2>7. Quyền riêng tư trẻ em</h2>
             <p>
               Bizora Video Studio không hướng tới đối tượng dưới 13 tuổi (hoặc độ tuổi tối thiểu theo pháp luật địa phương) và không cố ý thu thập thông tin cá nhân từ trẻ em.
             </p>
           </section>
 
-          <section id="vi-contact" class="privacy-section">
+          <section id="vi-contact" class="legal-section">
             <h2>8. Cập nhật &amp; Liên hệ</h2>
             <p>
               Chính sách này có thể được cập nhật định kỳ khi ứng dụng bổ sung tính năng mới hoặc theo yêu cầu pháp lý. Ngày hiệu lực mới sẽ luôn được hiển thị ở đầu trang.
             </p>
             <p>
-              Mọi câu hỏi về quyền riêng tư, hỗ trợ kỹ thuật hoặc yêu cầu xóa tài khoản/dữ liệu, vui lòng liên hệ qua email <a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a>.
+              Mọi câu hỏi về quyền riêng tư, hỗ trợ kỹ thuật hoặc yêu cầu xóa tài khoản/dữ liệu, vui lòng liên hệ qua email <a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a>, Zalo <strong>0564.193.283</strong> hoặc nút <strong>Báo cáo lỗi AI</strong> trong ứng dụng.
             </p>
           </section>
         </article>
@@ -642,20 +378,22 @@
       <div class="footer-col">
         <h4>Product</h4>
         <ul>
-          <li><a href="../#giao-dien">Interface</a></li>
-          <li><a href="../#thanh-pham">Showcase</a></li>
-          <li><a href="../#huong-dan">Install &amp; SHA-256</a></li>
-          <li><a href="../#phien-ban">Releases</a></li>
+          <li><a href="../#interface">Interface</a></li>
+          <li><a href="../#showcase">Showcase</a></li>
+          <li><a href="../#pricing">Pricing</a></li>
+          <li><a href="../#releases">Releases</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4>Legal &amp; Support</h4>
         <ul>
-          <li><a href="./">Privacy Policy</a></li>
           <li><a href="../terms/">Terms of Service</a></li>
-          <li><a href="../refund/">Refund Policy</a></li>
+          <li><a href="./">Privacy Policy</a></li>
+          <li><a href="../refund/">Credit &amp; Refund Policy</a></li>
+          <li><a href="../data-deletion/">Data Deletion</a></li>
           <li><a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a></li>
+          <li><span>Zalo: 0564.193.283</span></li>
         </ul>
       </div>
     </div>
@@ -664,69 +402,14 @@
       <p>&copy; 2026 Bizora Video Studio · Official Windows Distribution</p>
       <div class="footer-bottom-links">
         <a href="../">Home</a>
-        <a href="./">Privacy</a>
         <a href="../terms/">Terms</a>
         <a href="../refund/">Refunds</a>
-        <a href="#privacy-title">Top</a>
+        <a href="../data-deletion/">Data Deletion</a>
+        <a href="#legal-title">Top</a>
       </div>
     </div>
   </footer>
 
-  <script>
-    (() => {
-      const btnEn = document.getElementById('btn-lang-en');
-      const btnVi = document.getElementById('btn-lang-vi');
-      const policyEn = document.getElementById('policy-en');
-      const policyVi = document.getElementById('policy-vi');
-      const summaryEn = document.getElementById('summary-en');
-      const summaryVi = document.getElementById('summary-vi');
-      const titleEl = document.getElementById('privacy-title');
-      const leadEl = document.getElementById('privacy-lead-text');
-      const metaEffectiveEl = document.getElementById('meta-effective');
-
-      const COPY = {
-        en: {
-          docTitle: 'Privacy Policy | Bizora Video Studio',
-          title: 'Privacy Policy',
-          lead: 'Bizora Video Studio is a Windows desktop application for AI video creation, dubbing, and publishing. This policy explains what stays on your device, what is processed when you use cloud features, and how you control your data.',
-          effective: 'Effective date: November 27, 2026'
-        },
-        vi: {
-          docTitle: 'Chính sách bảo mật | Bizora Video Studio',
-          title: 'Chính sách bảo mật',
-          lead: 'Bizora Video Studio là ứng dụng máy tính ưu tiên xử lý cục bộ trên Windows để dựng video review, dịch lồng tiếng, tạo video AI và lên lịch đăng kênh. Chính sách này giải thích rõ dữ liệu nào ở lại trên máy bạn, dữ liệu nào được xử lý khi đăng nhập hoặc dùng tính năng AI đám mây, và cách bạn kiểm soát dữ liệu của mình.',
-          effective: 'Ngày hiệu lực: 27/11/2026'
-        }
-      };
-
-      function applyLang(lang, updateHash = false) {
-        const isVi = lang === 'vi';
-        const c = isVi ? COPY.vi : COPY.en;
-        document.documentElement.lang = isVi ? 'vi' : 'en';
-        document.title = c.docTitle;
-        titleEl.textContent = c.title;
-        leadEl.textContent = c.lead;
-        metaEffectiveEl.textContent = c.effective;
-
-        btnEn.setAttribute('aria-pressed', String(!isVi));
-        btnVi.setAttribute('aria-pressed', String(isVi));
-        policyEn.hidden = isVi;
-        summaryEn.hidden = isVi;
-        policyVi.hidden = !isVi;
-        summaryVi.hidden = !isVi;
-
-        if (updateHash) {
-          history.replaceState(null, '', isVi ? '#vi' : '#en');
-        }
-      }
-
-      btnEn.addEventListener('click', () => applyLang('en', true));
-      btnVi.addEventListener('click', () => applyLang('vi', true));
-
-      if (window.location.hash === '#vi' || new URLSearchParams(window.location.search).get('lang') === 'vi') {
-        applyLang('vi', false);
-      }
-    })();
-  </script>
+  <script src="../legal.js?v=20261201a" defer></script>
 </body>
 </html>

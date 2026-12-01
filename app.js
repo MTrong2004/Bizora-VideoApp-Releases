@@ -983,7 +983,7 @@
       foot.className = 'spec-panel-foot';
       const releasePageLink = document.createElement('a');
       releasePageLink.className = 'ext-link';
-      releasePageLink.href = '#phien-ban';
+      releasePageLink.href = '#releases';
       const linkLabel = document.createElement('span');
       linkLabel.textContent = 'View release notes';
       releasePageLink.append(linkLabel, makeIconNode('arrow-right', 13));
@@ -2462,6 +2462,28 @@
     }
   }
 
+  const LEGACY_HASH_ALIASES = Object.freeze({
+    '#giao-dien': '#interface',
+    '#thanh-pham': '#showcase',
+    '#huong-dan': '#install',
+    '#phien-ban': '#releases',
+    '#kiem-tra-tep': '#verify'
+  });
+
+  function initLegacyHashRedirect() {
+    if (typeof window === 'undefined') return;
+    const syncHash = () => {
+      const nextHash = LEGACY_HASH_ALIASES[window.location.hash];
+      if (!nextHash) return;
+      const target = document.getElementById(nextHash.slice(1));
+      history.replaceState(null, '', nextHash);
+      target?.scrollIntoView({ behavior: 'auto' });
+    };
+    syncHash();
+    window.addEventListener('hashchange', syncHash);
+  }
+
+  initLegacyHashRedirect();
   initTopbarScrollState();
   initImpactBandVideo();
   initLuxuryInteractions();
