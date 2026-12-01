@@ -24,8 +24,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261201a">
-  <link rel="stylesheet" href="../legal.css?v=20261201a">
+  <link rel="stylesheet" href="../styles.css?v=20261201b">
+  <link rel="stylesheet" href="../legal.css?v=20261201b">
 </head>
 <body data-legal-page="privacy">
   <a class="skip-link" href="#legal-title">Skip to privacy policy</a>
@@ -39,8 +39,9 @@
   </div>
 
   <div class="gradient-blur" aria-hidden="true"></div>
+  <div class="nav-sentinel" id="nav-sentinel" aria-hidden="true"></div>
 
-  <header class="topbar is-scrolled">
+  <header class="topbar">
     <nav class="pill-nav" aria-label="Primary">
       <a class="brand" href="../" aria-label="Bizora Video Studio Home">
         <img class="brand-logo" src="../assets/logo.svg?v=20261125c" width="24" height="24" alt="">
@@ -63,7 +64,8 @@
           <span class="pill-rim-ring" aria-hidden="true"></span>
           <span class="pill-rim-core" aria-hidden="true"></span>
           <span class="pill-rim-label">
-            <span>Home</span>
+            <bizora-icon name="arrow-left" size="13"></bizora-icon>
+            <span>Back to Studio</span>
           </span>
         </a>
       </div>
@@ -73,8 +75,14 @@
   <main id="main-content" class="site-main legal-shell">
     <div class="container">
       <section class="legal-hero">
-        <div class="legal-kicker-row">
-          <span class="legal-kicker">BIZORA VIDEO STUDIO · PRIVACY POLICY</span>
+        <div class="legal-top-row">
+          <nav class="legal-breadcrumb" aria-label="Breadcrumb">
+            <a href="../">Bizora Studio</a>
+            <bizora-icon name="chevron-right" size="13"></bizora-icon>
+            <span>Legal</span>
+            <bizora-icon name="chevron-right" size="13"></bizora-icon>
+            <span id="legal-crumb-current">Privacy Policy</span>
+          </nav>
           <div class="lang-switcher" role="group" aria-label="Policy language">
             <button type="button" class="lang-btn" id="btn-lang-en" aria-pressed="true">English</button>
             <button type="button" class="lang-btn" id="btn-lang-vi" aria-pressed="false">Tiếng Việt</button>
@@ -86,21 +94,25 @@
           Bizora Video Studio is a Windows desktop application for AI video creation, dubbing, and publishing. This policy explains what stays on your device, what is processed when you use cloud features, and how you control your data.
         </p>
         <div class="legal-meta">
-          <span id="meta-effective">Effective date: December 1, 2026</span>
-          <span>Platform: Windows 10/11 (64-bit)</span>
-          <span>Support: support@bizora.com.vn · Zalo 0564.193.283</span>
+          <span class="legal-meta-item"><bizora-icon name="calendar" size="14"></bizora-icon><span id="meta-effective">Effective date: December 1, 2026</span></span>
+          <span class="legal-meta-item"><bizora-icon name="monitor" size="14"></bizora-icon><span>Windows 10/11 (64-bit)</span></span>
+          <span class="legal-meta-item"><bizora-icon name="mail" size="14"></bizora-icon><a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a></span>
+          <span class="legal-meta-item"><bizora-icon name="message-circle" size="14"></bizora-icon><span>Zalo 0564.193.283</span></span>
         </div>
 
         <div class="legal-summary-grid" id="summary-en">
           <div class="legal-summary-card">
+            <div class="legal-summary-icon" aria-hidden="true"><bizora-icon name="hard-drive" size="18"></bizora-icon></div>
             <h2>Local-First Media</h2>
             <p>Your projects, source videos, scripts, subtitles, and exported MP4 files remain on your Windows PC.</p>
           </div>
           <div class="legal-summary-card">
+            <div class="legal-summary-icon" aria-hidden="true"><bizora-icon name="shield-check" size="18"></bizora-icon></div>
             <h2>No Data Selling</h2>
             <p>We never sell personal information or share your content with third-party advertisers.</p>
           </div>
           <div class="legal-summary-card">
+            <div class="legal-summary-icon" aria-hidden="true"><bizora-icon name="cloud" size="18"></bizora-icon></div>
             <h2>Explicit Cloud Requests</h2>
             <p>Only prompts or inputs required for AI, voiceover, auth, or publishing features you trigger are sent securely via HTTPS.</p>
           </div>
@@ -108,14 +120,17 @@
 
         <div class="legal-summary-grid" id="summary-vi" hidden>
           <div class="legal-summary-card">
+            <div class="legal-summary-icon" aria-hidden="true"><bizora-icon name="hard-drive" size="18"></bizora-icon></div>
             <h2>Xử lý cục bộ trên máy</h2>
             <p>Dự án, video nguồn, kịch bản, phụ đề và tệp MP4 xuất ra được lưu và xử lý ngay trên thiết bị Windows của bạn.</p>
           </div>
           <div class="legal-summary-card">
+            <div class="legal-summary-icon" aria-hidden="true"><bizora-icon name="shield-check" size="18"></bizora-icon></div>
             <h2>Không bán dữ liệu</h2>
             <p>Chúng tôi không bán dữ liệu cá nhân và không chia sẻ nội dung của bạn cho bên quảng cáo thứ ba.</p>
           </div>
           <div class="legal-summary-card">
+            <div class="legal-summary-icon" aria-hidden="true"><bizora-icon name="cloud" size="18"></bizora-icon></div>
             <h2>Chỉ gửi khi bạn kích hoạt</h2>
             <p>Chỉ các prompt hoặc dữ liệu đầu vào cần cho tính năng AI, lồng tiếng, tài khoản hoặc đăng kênh do bạn bấm chạy mới được gửi qua HTTPS.</p>
           </div>
@@ -410,6 +425,6 @@
     </div>
   </footer>
 
-  <script src="../legal.js?v=20261201a" defer></script>
+  <script src="../legal.js?v=20261201b" defer></script>
 </body>
 </html>

@@ -590,13 +590,16 @@
 
   .pill-links a:hover,
   .pill-links a:focus-visible,
+  .pill-links a[aria-current="page"],
   .topbar.is-scrolled .pill-links a:hover,
-  .topbar.is-scrolled .pill-links a:focus-visible {
+  .topbar.is-scrolled .pill-links a:focus-visible,
+  .topbar.is-scrolled .pill-links a[aria-current="page"] {
     color: var(--text-primary);
   }
 
   .pill-links a:hover::after,
-  .pill-links a:focus-visible::after {
+  .pill-links a:focus-visible::after,
+  .pill-links a[aria-current="page"]::after {
     transform: scaleX(1);
     transform-origin: left;
   }
