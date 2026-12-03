@@ -1,17 +1,25 @@
 {
-  "generatedAt": "2026-12-03T22:07:19.952Z",
+  "generatedAt": "2026-12-03T22:23:18.650Z",
   "releases": [
+    {
+      "tag": "v0.7.3",
+      "version": "0.7.3",
+      "title": "0.7.3",
+      "publishedAt": "2026-12-03T22:23:03Z",
+      "size": 261318021,
+      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.7.3/Bizora-Video-Studio-Setup-0.7.3.exe",
+      "assetName": "Bizora-Video-Studio-Setup-0.7.3.exe",
+      "sha256": "807e71067b9a09ef6bebc59537c3ebe32b428c6e598b6f1ccf4ea58289569f8b",
+      "notes": "Dữ liệu YouTube lưu tạm hết hạn sau 30 ngày, kể cả khi khôi phục bản sao lưu.",
+      "isLatest": true
+    },
     {
       "tag": "v0.7.2",
       "version": "0.7.2",
       "title": "0.7.2",
       "publishedAt": "2026-12-03T22:06:44Z",
-      "size": 261302132,
-      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.7.2/Bizora-Video-Studio-Setup-0.7.2.exe",
-      "assetName": "Bizora-Video-Studio-Setup-0.7.2.exe",
-      "sha256": "7c6e2434650f2b484b94003e17b11f3b4d32efac377a3c4add50702fcb8fdad1",
       "notes": "Cập nhật bước xác nhận đăng YouTube, bổ sung liên kết pháp lý khi kết nối Facebook và điều chỉnh báo cáo YouTube theo phạm vi quyền đăng video.",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "tag": "v0.7.1",
@@ -66,14 +74,6 @@
       "version": "0.4.3",
       "title": "0.4.3",
       "publishedAt": "2026-11-27T21:51:51Z",
-      "notes": "",
-      "isLatest": false
-    },
-    {
-      "tag": "v0.4.2",
-      "version": "0.4.2",
-      "title": "0.4.2",
-      "publishedAt": "2026-11-27T20:27:48Z",
       "notes": "",
       "isLatest": false
     }
