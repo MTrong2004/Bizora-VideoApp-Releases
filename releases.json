@@ -1,17 +1,25 @@
 {
-  "generatedAt": "2026-12-01T17:06:00.963Z",
+  "generatedAt": "2026-12-03T14:30:18.194Z",
   "releases": [
+    {
+      "tag": "v0.7.0",
+      "version": "0.7.0",
+      "title": "0.7.0",
+      "publishedAt": "2026-12-03T14:30:01Z",
+      "size": 260929593,
+      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.7.0/Bizora-Video-Studio-Setup-0.7.0.exe",
+      "assetName": "Bizora-Video-Studio-Setup-0.7.0.exe",
+      "sha256": "d622e72f4c2b43b796fa9e749342a628674e3efc97a8a71c252aa1ccaef2f445",
+      "notes": "",
+      "isLatest": true
+    },
     {
       "tag": "v0.6.1",
       "version": "0.6.1",
       "title": "0.6.1",
       "publishedAt": "2026-12-01T17:05:17Z",
-      "size": 234382410,
-      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.6.1/Bizora-Video-Studio-Setup-0.6.1.exe",
-      "assetName": "Bizora-Video-Studio-Setup-0.6.1.exe",
-      "sha256": "85a9c12d0cfcbb0bc8de2e8bd136d18995428cc0990f7690e10e1aad564a6654",
       "notes": "",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "tag": "v0.6.0",
@@ -67,14 +75,6 @@
       "title": "Bizora Video Studio v0.4.0",
       "publishedAt": "2026-11-27T03:37:55Z",
       "notes": "- Nâng cấp xưởng Tạo Video AI: Tách riêng khu vực Google Flow và Muse, hiển thị rõ email đang kết nối, tách biệt hồ sơ theo từng người dùng và nâng cao độ chính xác khi dựng kịch bản sản phẩm.\n- Nâng cấp Review Phim & Review Truyện: Tự động nhận diện chuyển cảnh, hỗ trợ làm mờ phụ đề gốc tự nhiên, nâng cấp cắt khung truyện với hiệu ứng lia dọc 16:9 và giữ nhịp hình ảnh khớp sát lời thuyết minh.\n- Minh bạch gói Credit & dự toán chi phí: Hiển thị đầy đủ quyền lợi từng gói nạp và đồng bộ bảng tính Credit ước tính sát với chi phí xử lý thực tế.\n- Kết nối mượt mà & cập nhật ổn định: Tự động đồng bộ cấu hình hệ thống tức thì để hạn chế gián đoạn, đồng thời tối ưu trình cập nhật nền giúp chuyển sang phiên bản mới liền mạch hơn.\n- Tăng cường bảo mật & bảo vệ bản quyền: Nâng cấp toàn diện hệ thống bảo vệ ứng dụng, tài khoản và bản quyền sử dụng, mang lại trải nghiệm vận hành an toàn và tin cậy hơn.",
-      "isLatest": false
-    },
-    {
-      "tag": "v0.3.17",
-      "version": "0.3.17",
-      "title": "0.3.17",
-      "publishedAt": "2026-11-27T00:22:12Z",
-      "notes": "",
       "isLatest": false
     }
   ]
