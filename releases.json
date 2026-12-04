@@ -1,17 +1,25 @@
 {
-  "generatedAt": "2026-12-03T22:23:45.747Z",
+  "generatedAt": "2026-12-04T17:23:57.630Z",
   "releases": [
+    {
+      "tag": "v0.7.4",
+      "version": "0.7.4",
+      "title": "0.7.4",
+      "publishedAt": "2026-12-04T17:23:46Z",
+      "size": 261360427,
+      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.7.4/Bizora-Video-Studio-Setup-0.7.4.exe",
+      "assetName": "Bizora-Video-Studio-Setup-0.7.4.exe",
+      "sha256": "c271cc3978572631efd980d0eb434ae3479bcf114450275f80168d02f33deed6",
+      "notes": "",
+      "isLatest": true
+    },
     {
       "tag": "v0.7.3",
       "version": "0.7.3",
       "title": "0.7.3",
       "publishedAt": "2026-12-03T22:23:03Z",
-      "size": 261318021,
-      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.7.3/Bizora-Video-Studio-Setup-0.7.3.exe",
-      "assetName": "Bizora-Video-Studio-Setup-0.7.3.exe",
-      "sha256": "807e71067b9a09ef6bebc59537c3ebe32b428c6e598b6f1ccf4ea58289569f8b",
       "notes": "Dữ liệu YouTube lưu tạm hết hạn sau 30 ngày, kể cả khi khôi phục bản sao lưu.",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "tag": "v0.7.2",
@@ -66,14 +74,6 @@
       "version": "0.4.4",
       "title": "0.4.4",
       "publishedAt": "2026-11-27T23:35:10Z",
-      "notes": "",
-      "isLatest": false
-    },
-    {
-      "tag": "v0.4.3",
-      "version": "0.4.3",
-      "title": "0.4.3",
-      "publishedAt": "2026-11-27T21:51:51Z",
       "notes": "",
       "isLatest": false
     }
