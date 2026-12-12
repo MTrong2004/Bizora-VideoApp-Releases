@@ -140,7 +140,7 @@
         crumb: 'Chính sách bảo mật',
         title: 'Chính sách bảo mật',
         lead: 'Bizora Video Studio là ứng dụng máy tính ưu tiên xử lý cục bộ trên Windows để dựng video review, dịch lồng tiếng, tạo video AI và lên lịch đăng kênh. Chính sách này giải thích rõ dữ liệu nào ở lại trên máy bạn, dữ liệu nào được xử lý khi đăng nhập hoặc dùng tính năng AI đám mây, và cách bạn kiểm soát dữ liệu của mình.',
-        effective: 'Ngày hiệu lực: 01/12/2026'
+        effective: 'Ngày hiệu lực: 12/12/2026'
       }
     },
     terms: {
@@ -149,14 +149,14 @@
         crumb: 'Terms of Service',
         title: 'Terms of Service',
         lead: 'These Terms of Service govern your use of the Bizora Video Studio desktop application, cloud credit services, and official website at videoai.bizora.com.vn.',
-        effective: 'Effective date: December 1, 2026'
+        effective: 'Effective date: December 12, 2026'
       },
       vi: {
         docTitle: 'Điều khoản dịch vụ | Bizora Video Studio',
         crumb: 'Điều khoản dịch vụ',
         title: 'Điều khoản dịch vụ',
         lead: 'Điều khoản dịch vụ này quy định việc sử dụng ứng dụng máy tính Bizora Video Studio, dịch vụ Credit đám mây và trang web chính thức tại videoai.bizora.com.vn.',
-        effective: 'Ngày hiệu lực: 01/12/2026'
+        effective: 'Ngày hiệu lực: 12/12/2026'
       }
     },
     refund: {
@@ -164,15 +164,15 @@
         docTitle: 'Credit & Refund Policy | Bizora Video Studio',
         crumb: 'Credit & Refund Policy',
         title: 'Credit & Refund Policy',
-        lead: 'This policy explains how AI Credits work in Bizora Video Studio, when held Credits are automatically returned on failed jobs, and how duplicate or undelivered PayOS transfers are resolved.',
-        effective: 'Effective date: December 1, 2026'
+        lead: 'This policy explains how AI Credits work in Bizora Video Studio, when held Credits are automatically returned on failed jobs, and how duplicate or undelivered Creem (USD) and PayOS (VND) payments are resolved.',
+        effective: 'Effective date: December 12, 2026'
       },
       vi: {
         docTitle: 'Chính sách Credit & Hoàn tiền | Bizora Video Studio',
         crumb: 'Chính sách Credit & Hoàn tiền',
         title: 'Chính sách Credit & Hoàn tiền',
-        lead: 'Chính sách này giải thích cơ chế Credit trong Bizora Video Studio, tự động hoàn Credit khi tác vụ AI lỗi và cách đối soát khi giao dịch PayOS gặp sự cố.',
-        effective: 'Ngày hiệu lực: 01/12/2026'
+        lead: 'Chính sách này giải thích cơ chế Credit trong Bizora Video Studio, tự động hoàn Credit khi tác vụ AI lỗi và cách đối soát khi giao dịch Creem (USD) hoặc PayOS (VND) gặp sự cố.',
+        effective: 'Ngày hiệu lực: 12/12/2026'
       }
     },
     deletion: {
