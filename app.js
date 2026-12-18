@@ -3,22 +3,24 @@
 
   const REPO_OWNER = 'MTrong2004';
   const REPO_NAME = 'Bizora-VideoApp-Releases';
-  const RELEASES_FEED_URL = './releases.json';
+  const RELEASES_FEED_URL = new URL('./releases.json', document.currentScript.src).href;
   const RELEASES_API_URL = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/releases?per_page=10`;
   const PREVIEWS_FEED_URL = './previews.json';
   const SAMPLES_FEED_URL = './samples.json';
   const LATEST_RELEASE_URL = `https://github.com/${REPO_OWNER}/${REPO_NAME}/releases/latest`;
+  const MICROSOFT_STORE_URL = 'https://apps.microsoft.com/detail/9p2stg6zr2km';
+  const MICROSOFT_STORE_ID = '9P2STG6ZR2KM';
 
   const FALLBACK_RELEASE = {
-    tag: 'v0.1.0',
-    version: '0.1.0',
-    title: 'Bizora Video Studio v0.1.0',
-    publishedAt: '2026-11-24T08:08:48Z',
-    size: 122348422,
+    tag: 'v0.8.3',
+    version: '0.8.3',
+    title: 'Bizora Video Studio v0.8.3',
+    publishedAt: '2026-12-14T20:53:56Z',
+    size: 266253917,
     downloadUrl: LATEST_RELEASE_URL,
-    assetName: 'Bizora-Video-Studio-Setup-0.1.0.exe',
-    sha256: '',
-    notes: 'Initial public release featuring built-in auto-update support inside Settings.',
+    assetName: 'Bizora-Video-Studio-Setup-0.8.3.exe',
+    sha256: 'a574454daf7a65f79832adc2c2f0aaf2d7f3c6e8cff3f7cd9bb302eddbd35cfe',
+    notes: '',
     isLatest: true
   };
 
@@ -298,7 +300,14 @@
       'M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z',
       'm22 9-6 6',
       'm16 9 6 6'
-    ]
+    ],
+    microsoft: ['M3 3h8v8H3z', 'M13 3h8v8h-8z', 'M3 13h8v8H3z', 'M13 13h8v8h-8z'],
+    'badge-check': [
+      'M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z',
+      'm9 12 2 2 4-4'
+    ],
+    'credit-card': ['M2 7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z', 'M2 10h20'],
+    'file-check': ['M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z', 'M14 2v4a2 2 0 0 0 2 2h4', 'm9 15 2 2 4-4']
   });
 
   function createIconSvg(name, size = 16) {
@@ -930,6 +939,18 @@
       const sizeVal = addRow('File Size');
       const osVal = addRow('Operating System');
       osVal.textContent = 'Windows 10 / 11 (64-bit)';
+
+      const storeVal = addRow('Microsoft Store');
+      const storeLink = document.createElement('a');
+      storeLink.className = 'inline-anchor mono';
+      storeLink.href = MICROSOFT_STORE_URL;
+      storeLink.target = '_blank';
+      storeLink.rel = 'noopener noreferrer';
+      storeLink.textContent = `Verified · ID ${MICROSOFT_STORE_ID}`;
+      storeVal.append(storeLink);
+
+      const pubVal = addRow('Publisher');
+      pubVal.textContent = 'Bizora · IARC 3+';
 
       const shaBlock = document.createElement('div');
       shaBlock.className = 'sha-block';
@@ -2422,7 +2443,7 @@
     if (!motionOk) return;
 
     if (window.matchMedia?.('(pointer: fine)')?.matches) {
-      const cards = document.querySelectorAll('.tier-card, .spec-panel, .release-card');
+      const cards = document.querySelectorAll('.tier-card, .spec-panel, .release-card, .trust-card, .store-verify-card');
       for (const card of cards) {
         let rafId = 0;
         let nextX = 0;
@@ -2483,6 +2504,65 @@
     window.addEventListener('hashchange', syncHash);
   }
 
+  // Public web stream ID. Leave disabled until the owner has a matching GA4 property.
+  const MEASUREMENT_ID = '';
+
+  function initSiteMeasurement() {
+    if (location.origin !== 'https://videoai.bizora.com.vn' || !/^G-[A-Z0-9]+$/.test(MEASUREMENT_ID)) return;
+    const footer = document.querySelector('.topic-footer, .site-footer .footer-bottom-links');
+    if (!footer) return;
+    const vi = document.documentElement.lang === 'vi';
+    const key = 'bizora.analytics.optIn';
+    let enabled = false;
+    try { enabled = localStorage.getItem(key) === 'yes'; } catch { /* Storage is optional. */ }
+    const button = document.createElement('button');
+    button.className = 'measurement-choice';
+    button.type = 'button';
+    button.textContent = vi ? 'Cho phép Google Analytics đo lượt xem và nhấp tải' : 'Allow Google Analytics to measure visits and download clicks';
+    button.setAttribute('aria-pressed', String(enabled));
+    footer.append(button);
+    button.addEventListener('click', () => {
+      try {
+        if (enabled) localStorage.removeItem(key);
+        else localStorage.setItem(key, 'yes');
+      } catch {
+        button.textContent = vi ? 'Trình duyệt đã chặn lưu tùy chọn' : 'Browser storage is unavailable';
+        return;
+      }
+      location.reload();
+    });
+    if (!enabled) return;
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', MEASUREMENT_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: location.origin + location.pathname
+    });
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + MEASUREMENT_ID;
+    document.head.append(script);
+
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a[href]');
+      if (!link || event.defaultPrevented) return;
+      let destination;
+      if (link.href === MICROSOFT_STORE_URL && link.matches('.shiny-cta, .btn-pill-rim, .tier-btn')) destination = 'microsoft_store';
+      else if (link.href.startsWith(`https://github.com/${REPO_OWNER}/${REPO_NAME}/releases/download/`) && link.pathname.endsWith('.exe')) destination = 'installer';
+      else if (link.href === LATEST_RELEASE_URL) destination = 'release_page';
+      else return;
+      gtag('event', 'download_click', {
+        destination,
+        page_language: document.documentElement.lang,
+        placement: link.closest('header, footer, section, article')?.id || link.id || link.closest('header, footer, article')?.localName || 'page'
+      });
+    });
+  }
+
+  initSiteMeasurement();
   initLegacyHashRedirect();
   initTopbarScrollState();
   initImpactBandVideo();

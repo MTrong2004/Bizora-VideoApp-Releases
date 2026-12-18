@@ -1,0 +1,141 @@
+/* Shares the release site's design tokens, hero and navigation. */
+.locale-link {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  font: 600 .875rem var(--font-body);
+  color: var(--text-strong);
+  text-decoration: none;
+}
+.pill-nav .pill-links, .topbar.is-scrolled .pill-nav .pill-links {
+  gap: clamp(.8rem, 1.45vw, 1.6rem);
+}
+#interface .ui-story-stage-glow { inset-inline: -1rem; }
+.topics[id] { scroll-margin-top: 6rem; }
+.topics, .story, .topic-footer {
+  position: relative;
+  text-wrap: pretty;
+}
+.topics, .topic-footer {
+  border-block-start: 1px solid var(--border-hairline);
+  padding-block: clamp(2.5rem, 5vw, 4.75rem);
+}
+.topics h2, .story h1, .reading h2, .topics h3 {
+  font-family: var(--font-display);
+  letter-spacing: -.025em;
+  line-height: 1.28;
+  text-wrap: balance;
+}
+:lang(vi) .hero-title { line-height: 1.23; }
+.topics h2 { font-size: clamp(1.9rem, 3.2vw, 3.15rem); }
+.topics ul {
+  list-style: none;
+  margin: 1.8rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem 2.4rem;
+}
+#learn ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.topics li a {
+  display: block;
+  padding-block: 1.45rem;
+  border-block-start: 1px solid var(--border-strong);
+  text-decoration: none;
+  color: var(--text-primary);
+}
+.topics h3 { font-size: 1.24rem; }
+.topics li a:is(:hover,:focus-visible), .topic-footer a:hover, .locale-link:hover {
+  color: var(--accent-sky);
+  border-color: currentColor;
+}
+.topics p, .story p {
+  line-height: 1.8;
+  margin-block-start: .8rem;
+  color: var(--text-secondary);
+}
+.topics li p { font-size: .94rem; }
+.story { padding-block: clamp(7rem, 11vw, 10rem) 5rem; }
+.story-hero {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-block-end: clamp(2rem, 6vw, 5rem);
+  border-block-end: 1px solid var(--border-strong);
+}
+.story h1 {
+  margin-block: .65rem 1.25rem;
+  font-size: clamp(2.1rem, 3.9vw, 4rem);
+  line-height: 1.15;
+}
+.story-hero img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border: 1px solid var(--border-strong);
+  border-radius: .85rem;
+  box-shadow: 0 1rem 5rem var(--accent-orb);
+}
+.story .hero-actions {
+  justify-content: start;
+  gap: .65rem;
+  margin-block-start: 1.75rem;
+}
+.story .hero-actions a { padding-inline: 1.05rem; font-size: .92rem; }
+.reading { max-inline-size: 46rem; }
+.story .reading { margin-inline: auto; }
+.reading :is(h2,h3) { margin-block: 2.2rem .75rem; }
+.reading h2 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+.reading p { color: var(--text-strong); font-size: 1.0625rem; }
+.reading > a, .back-link, .topic-footer a {
+  display: flex;
+  align-items: center;
+  inline-size: fit-content;
+  min-block-size: 44px;
+}
+.reading a:not([class]), .back-link { color: var(--text-code); text-underline-offset: .25em; }
+.topic-footer { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+.topic-footer a { color: var(--text-secondary); font-size: .875rem; }
+@media (max-width: 65rem) {
+  .pill-nav .pill-links { display: none; }
+  .topics ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story-hero { grid-template-columns: 1fr; }
+  .story { max-inline-size: 46rem; }
+}
+@media (max-width: 44rem) {
+  .topics ul, #learn ul { grid-template-columns: 1fr; gap: 0; }
+  .pill-nav, .pill-nav .pill-actions { gap: .2rem; }
+  .pill-nav .btn-pill-rim { min-block-size: 44px; }
+  .story .hero-actions { justify-content: center; }
+}
+@media (max-width: 24rem) {
+  .pill-nav .brand-text, .pill-nav .pill-rim-label bizora-icon:last-child { display: none; }
+  .pill-nav .btn-pill-rim { padding-inline: .65rem; }
+  .pill-nav .brand { min-inline-size: 44px; min-block-size: 44px; }
+}
+.measurement-choice {
+  padding: .5rem .75rem;
+  min-block-size: 44px;
+  font: 400 .8125rem var(--font-body);
+  border: 1px solid var(--border-strong);
+  border-radius: .6rem;
+  color: var(--text-strong);
+  background: var(--bg-surface);
+  cursor: pointer;
+  text-wrap: balance;
+}
+.measurement-choice[aria-pressed="true"] {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+  background: var(--accent-soft);
+}
+.measurement-choice::after { content: ' · Off'; }
+.measurement-choice[aria-pressed="true"]::after { content: ' · On'; }
+.measurement-choice:lang(vi)::after { content: ' · Tắt'; }
+.measurement-choice:lang(vi)[aria-pressed="true"]::after { content: ' · Bật'; }
+@media (max-width: 24rem) {
+  .hero-actions .shiny-cta { padding-inline: .75rem; }
+  .hero-actions .shiny-cta .btn-ver { display: none; }
+}

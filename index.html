@@ -9,6 +9,10 @@
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://videoai.bizora.com.vn/">
 
+  <link rel="alternate" hreflang="en" href="https://videoai.bizora.com.vn/">
+  <link rel="alternate" hreflang="vi" href="https://videoai.bizora.com.vn/vi/">
+  <link rel="alternate" hreflang="x-default" href="https://videoai.bizora.com.vn/">
+  <link rel="stylesheet" href="./discover.css?v=1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Bizora Video Studio">
   <meta property="og:locale" content="en_US">
@@ -37,7 +41,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20261201a">
+  <link rel="stylesheet" href="./styles.css?v=20261218a">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -45,7 +49,14 @@
     "name": "Bizora Video Studio",
     "operatingSystem": "Windows 10, Windows 11 (64-bit)",
     "applicationCategory": "MultimediaApplication",
+    "offers": {"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free installer. Optional AI credit purchases."},
+    "contentRating": "IARC 3+",
     "url": "https://videoai.bizora.com.vn/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9p2stg6zr2km",
+    "sameAs": [
+      "https://apps.microsoft.com/detail/9p2stg6zr2km",
+      "https://github.com/MTrong2004/Bizora-VideoApp-Releases"
+    ],
     "image": "https://videoai.bizora.com.vn/assets/og-cover.jpg?v=20261126b",
     "description": "Local-first AI video production studio for Windows: film and story reviews, AI dubbing, affiliate videos, and 3D AI animation.",
     "publisher": {
@@ -86,18 +97,22 @@
       <div class="pill-links">
         <a href="#interface">Interface</a>
         <a href="#showcase">Showcase</a>
+        <a href="#features">Features</a>
+        <a href="#trust">Trust</a>
         <a href="#pricing">Pricing</a>
         <a href="#install">Install</a>
         <a href="#releases">Releases</a>
       </div>
 
       <div class="pill-actions">
-        <a id="header-download-btn" class="btn-pill-rim" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">
+        <a class="locale-link" lang="vi" hreflang="vi" href="./vi/" aria-label="Tiếng Việt">VI</a>
+        <a id="header-store-btn" class="btn-pill-rim" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">
           <span class="pill-rim-ring" aria-hidden="true"></span>
           <span class="pill-rim-core" aria-hidden="true"></span>
           <span class="pill-rim-label">
-            <span>Download Windows</span>
-            <bizora-icon name="arrow-right" size="13"></bizora-icon>
+            <bizora-icon name="microsoft" size="13"></bizora-icon>
+            <span>Microsoft Store</span>
+            <bizora-icon name="external-link" size="12"></bizora-icon>
           </span>
         </a>
       </div>
@@ -127,6 +142,16 @@
         </div>
 
         <div class="container hero-inner">
+          <a class="hero-store-eyebrow" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">
+            <bizora-icon name="microsoft" size="14"></bizora-icon>
+            <span>Official on Microsoft Store</span>
+            <span class="eyebrow-sep" aria-hidden="true"></span>
+            <span class="mono">ID 9P2STG6ZR2KM</span>
+            <span class="eyebrow-sep" aria-hidden="true"></span>
+            <span>IARC 3+</span>
+            <bizora-icon name="external-link" size="13"></bizora-icon>
+          </a>
+
           <h1 class="hero-title">
             <span class="hero-grad-line">All-in-One AI Video Studio</span>
             <span class="hero-grad-line">
@@ -139,41 +164,44 @@
           </p>
 
           <div class="hero-actions">
-            <a id="hero-download-btn" class="shiny-cta" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">
+            <a id="hero-store-btn" class="shiny-cta" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">
               <span class="shiny-cta-inner">
-                <bizora-icon name="download" size="16"></bizora-icon>
-                <span>Download Installer</span>
-                <span id="hero-download-ver" class="btn-ver">v0.1.0</span>
-                <bizora-icon name="arrow-right" size="15" class="cta-arrow"></bizora-icon>
+                <bizora-icon name="microsoft" size="16"></bizora-icon>
+                <span>Get on Microsoft Store</span>
+                <span class="btn-ver">Official</span>
+                <bizora-icon name="external-link" size="14" class="cta-arrow"></bizora-icon>
               </span>
             </a>
 
-            <a class="btn-noir-secondary" href="#releases">
-              <bizora-icon name="layers" size="16"></bizora-icon>
-              <span>Release Notes</span>
+            <a id="hero-download-btn" class="btn-noir-secondary" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">
+              <bizora-icon name="download" size="16"></bizora-icon>
+              <span>Direct Installer</span>
+              <span id="hero-download-ver" class="btn-ver">v0.8.3</span>
             </a>
           </div>
 
           <p class="hero-spec" id="hero-spec-line">
-            <span class="mono" id="hero-asset-name">Bizora-Video-Studio-Setup-0.1.0.exe</span>
+            <span>Verified on Microsoft Store (Zero SmartScreen)</span>
             <span class="dot" aria-hidden="true">·</span>
-            <span id="hero-asset-size">116.7 MB</span>
+            <span class="mono" id="hero-asset-name">Bizora-Video-Studio-Setup-0.8.3.exe</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span id="hero-asset-size">253.9 MB</span>
             <span class="dot" aria-hidden="true">·</span>
             <a class="inline-anchor" href="#verify">Verify SHA-256</a>
           </p>
         </div>
       </bizora-hero-ambient>
 
-      <!-- Full-Width Capabilities Strip -->
+      <!-- Full-Width Capabilities & Verification Strip -->
       <div class="trust-strip">
         <div class="container trust-inner">
-          <p class="trust-label">BUILT FOR SCALE:</p>
+          <p class="trust-label">VERIFIED &amp; BUILT FOR WINDOWS:</p>
           <ul class="trust-items">
-            <li><bizora-icon name="monitor" size="15"></bizora-icon><span>Windows 10/11 64-bit</span></li>
-            <li><bizora-icon name="film" size="15"></bizora-icon><span>YouTube 16:9</span></li>
-            <li><bizora-icon name="clapperboard" size="15"></bizora-icon><span>Shorts &amp; Reels 9:16</span></li>
-            <li><bizora-icon name="cpu" size="15"></bizora-icon><span>Local FFmpeg Engine</span></li>
-            <li><bizora-icon name="refresh-cw" size="15"></bizora-icon><span>In-App Auto Updates</span></li>
+            <li><bizora-icon name="microsoft" size="15"></bizora-icon><a class="trust-strip-link" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">Microsoft Store Certified</a></li>
+            <li><bizora-icon name="badge-check" size="15"></bizora-icon><span>IARC 3+ · Malware-Scanned</span></li>
+            <li><bizora-icon name="hard-drive" size="15"></bizora-icon><span>100% Local FFmpeg Engine</span></li>
+            <li><bizora-icon name="shield-check" size="15"></bizora-icon><span>SHA-256 Verified Releases</span></li>
+            <li><bizora-icon name="refresh-cw" size="15"></bizora-icon><span>Automatic Updates</span></li>
           </ul>
         </div>
       </div>
@@ -275,9 +303,118 @@
           </div>
           <div class="impact-identity-text">
             <strong>Bizora Video Studio</strong>
-            <span>Official distribution channel for Windows 10 &amp; 11 (64-bit)</span>
+            <span>Verified on Microsoft Store (9P2STG6ZR2KM) · Windows 10 &amp; 11 (64-bit)</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Trust, Store Verification & Transparency Section -->
+    <section id="trust" class="section section-bordered">
+      <div class="container">
+        <div class="section-head section-head-center" data-reveal>
+          <h2>Verified on Microsoft Store, <span class="text-accent">transparent by design</span></h2>
+          <p>Every layer of Bizora Video Studio is built to be auditable — from official Microsoft Store certification and public SHA-256 checksums to local-first processing and protected payments.</p>
+        </div>
+
+        <article class="store-verify-card" data-reveal>
+          <img class="store-verify-icon" src="./assets/icon.png?v=20261126b" width="56" height="56" alt="Bizora Video Studio icon">
+
+          <header class="store-verify-head">
+            <div class="store-verify-title-row">
+              <h3>Bizora Video Studio</h3>
+              <span class="store-verify-badge">
+                <bizora-icon name="badge-check" size="14"></bizora-icon>
+                <span>Microsoft Store Listed</span>
+              </span>
+            </div>
+            <p class="store-verify-publisher">Published by <strong>Bizora</strong> · Official Windows Distribution</p>
+          </header>
+
+          <dl class="store-meta-list">
+            <div>
+              <dt>Store ID</dt>
+              <dd class="mono">9P2STG6ZR2KM</dd>
+            </div>
+            <div>
+              <dt>Category</dt>
+              <dd>Multimedia Design</dd>
+            </div>
+            <div>
+              <dt>Age Rating</dt>
+              <dd>IARC 3+</dd>
+            </div>
+            <div>
+              <dt>Platform</dt>
+              <dd>Windows 10 / 11 (64-bit)</dd>
+            </div>
+          </dl>
+
+          <footer class="store-verify-actions">
+            <a class="btn btn-accent-solid" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">
+              <bizora-icon name="microsoft" size="15"></bizora-icon>
+              <span>Open Microsoft Store</span>
+              <bizora-icon name="external-link" size="14"></bizora-icon>
+            </a>
+            <span class="store-verify-note">Direct verification on apps.microsoft.com</span>
+          </footer>
+        </article>
+
+        <div class="trust-grid">
+          <article class="trust-card" data-reveal>
+            <div class="trust-card-top">
+              <span class="trust-card-icon" aria-hidden="true">
+                <bizora-icon name="microsoft" size="18"></bizora-icon>
+              </span>
+              <span class="trust-card-eyebrow mono">01 / STORE CERTIFIED</span>
+            </div>
+            <h3>Microsoft Store Reviewed</h3>
+            <p>Passes Microsoft Store policy and security screening before publication — clean 1-click install on Windows 10 &amp; 11 with zero SmartScreen warnings.</p>
+          </article>
+
+          <article class="trust-card" data-reveal>
+            <div class="trust-card-top">
+              <span class="trust-card-icon" aria-hidden="true">
+                <bizora-icon name="shield-check" size="18"></bizora-icon>
+              </span>
+              <span class="trust-card-eyebrow mono">02 / CRYPTOGRAPHIC PROOF</span>
+            </div>
+            <h3>Public SHA-256 &amp; Changelog</h3>
+            <p>Prefer the standalone .exe? Every GitHub release ships with a verifiable SHA-256 checksum, archived changelogs, and only the latest verified build served.</p>
+          </article>
+
+          <article class="trust-card" data-reveal>
+            <div class="trust-card-top">
+              <span class="trust-card-icon" aria-hidden="true">
+                <bizora-icon name="hard-drive" size="18"></bizora-icon>
+              </span>
+              <span class="trust-card-eyebrow mono">03 / LOCAL-FIRST PRIVACY</span>
+            </div>
+            <h3>Your Files Stay on Your PC</h3>
+            <p>Scripts, workspaces, and exported MP4s remain on your machine via local FFmpeg — backed by public Privacy Policy, Data Deletion, and in-app AI issue reporting.</p>
+          </article>
+
+          <article class="trust-card" data-reveal>
+            <div class="trust-card-top">
+              <span class="trust-card-icon" aria-hidden="true">
+                <bizora-icon name="credit-card" size="18"></bizora-icon>
+              </span>
+              <span class="trust-card-eyebrow mono">04 / PROTECTED BILLING</span>
+            </div>
+            <h3>Zero-Risk AI Credits</h3>
+            <p>Free to download with 1,000 starter credits. Optional top-ups run through Creem.io (Merchant of Record) and PayOS VietQR, with 100% auto credit return if a cloud job fails.</p>
+          </article>
+        </div>
+
+        <nav class="trust-proof-bar" aria-label="Verification and compliance links" data-reveal>
+          <a href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">Verify on Microsoft Store</a>
+          <a href="#verify">Inspect SHA-256</a>
+          <a href="./privacy/">Privacy Policy</a>
+          <a href="./terms/">Terms of Service</a>
+          <a href="./refund/">Credit &amp; Refund Policy</a>
+          <a href="./data-deletion/">Data Deletion</a>
+          <a href="mailto:support@bizora.com.vn">support@bizora.com.vn</a>
+        </nav>
       </div>
     </section>
 
@@ -381,57 +518,57 @@
         </div>
 
         <div class="install-grid">
-          <article class="tier-card" data-reveal>
+          <article class="tier-card tier-card-featured" data-reveal>
+            <span class="tier-badge">Recommended</span>
             <div class="tier-head">
-              <h3>Get Official Installer</h3>
-              <p>Download the latest Windows installer directly from our official release channel.</p>
+              <h3>Install via Microsoft Store</h3>
+              <p>Fastest Microsoft-verified installation for Windows 10 &amp; 11 with zero SmartScreen prompts.</p>
             </div>
             <div class="tier-metric">
               <span class="tier-num">01</span>
-              <span class="tier-unit">/ step one</span>
+              <span class="tier-unit">/ verified store</span>
             </div>
             <ul class="tier-list">
-              <li><bizora-icon name="check" size="15"></bizora-icon><span>Compatible with Windows 10 &amp; 11 (64-bit)</span></li>
-              <li><bizora-icon name="check" size="15"></bizora-icon><span>Standard Bizora-Video-Studio-Setup.exe package</span></li>
-              <li><bizora-icon name="check" size="15"></bizora-icon><span>Always serves the newest release with changelog</span></li>
-            </ul>
-            <a class="tier-btn tier-btn-ghost" href="#releases">View latest release</a>
-          </article>
-
-          <article class="tier-card tier-card-featured" data-reveal>
-            <span class="tier-badge">Primary Step</span>
-            <div class="tier-head">
-              <h3>Install &amp; Verify</h3>
-              <p>Quick per-user setup with SHA-256 checksum verification before launching.</p>
-            </div>
-            <div class="tier-metric">
-              <span class="tier-num">02</span>
-              <span class="tier-unit">/ one-time setup</span>
-            </div>
-            <ul class="tier-list">
-              <li><bizora-icon name="check" size="15"></bizora-icon><span>Clean installation without extra configuration</span></li>
-              <li><bizora-icon name="check" size="15"></bizora-icon><span>Verify the SHA-256 fingerprint right on this page</span></li>
-              <li><bizora-icon name="check" size="15"></bizora-icon><span>Clear Windows SmartScreen walkthrough below</span></li>
+              <li><bizora-icon name="check" size="15"></bizora-icon><span>Verified publisher Bizora · ID <span class="mono">9P2STG6ZR2KM</span></span></li>
+              <li><bizora-icon name="check" size="15"></bizora-icon><span>Zero Windows SmartScreen confirmation dialogs</span></li>
+              <li><bizora-icon name="check" size="15"></bizora-icon><span>Clean 1-click install, repair, and uninstall via Windows</span></li>
               <li><bizora-icon name="check" size="15"></bizora-icon><span>Preserves all local workspaces and project files</span></li>
             </ul>
-            <a id="step-download-btn" class="tier-btn tier-btn-primary" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">Download Installer</a>
+            <a class="tier-btn tier-btn-primary" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">Get on Microsoft Store</a>
           </article>
 
           <article class="tier-card" data-reveal>
             <div class="tier-head">
-              <h3>In-App Auto Updates</h3>
-              <p>New updates and fixes download and install smoothly from the Settings tab.</p>
+              <h3>Direct Standalone Installer</h3>
+              <p>Download the latest standalone Windows installer directly from GitHub Releases.</p>
+            </div>
+            <div class="tier-metric">
+              <span class="tier-num">02</span>
+              <span class="tier-unit">/ offline .exe</span>
+            </div>
+            <ul class="tier-list">
+              <li><bizora-icon name="check" size="15"></bizora-icon><span>Official Bizora-Video-Studio-Setup.exe package</span></li>
+              <li><bizora-icon name="check" size="15"></bizora-icon><span>Verify the SHA-256 fingerprint right on this page</span></li>
+              <li><bizora-icon name="check" size="15"></bizora-icon><span>Clean per-user installation without extra configuration</span></li>
+            </ul>
+            <a id="step-download-btn" class="tier-btn tier-btn-ghost" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">Download .exe Installer</a>
+          </article>
+
+          <article class="tier-card" data-reveal>
+            <div class="tier-head">
+              <h3>Automatic Updates</h3>
+              <p>New releases update seamlessly through Microsoft Store or directly inside Settings.</p>
             </div>
             <div class="tier-metric">
               <span class="tier-num">03</span>
-              <span class="tier-unit">/ automatic</span>
+              <span class="tier-unit">/ always current</span>
             </div>
             <ul class="tier-list">
               <li><bizora-icon name="check" size="15"></bizora-icon><span>Subtle banner notification when updates arrive</span></li>
               <li><bizora-icon name="check" size="15"></bizora-icon><span>Download and restart directly inside Settings</span></li>
               <li><bizora-icon name="check" size="15"></bizora-icon><span>Keeps projects, exported MP4s, and channels intact</span></li>
             </ul>
-            <a class="tier-btn tier-btn-ghost" href="#verify">Check SHA-256</a>
+            <a class="tier-btn tier-btn-ghost" href="#verify">Verify SHA-256</a>
           </article>
         </div>
 
@@ -440,16 +577,15 @@
             <h3 id="faq-heading" class="faq-title">Installation FAQ</h3>
 
             <details open>
-              <summary>How do I proceed if "Windows protected your PC" appears on first launch?</summary>
+              <summary>Should I install from Microsoft Store or the direct .exe installer?</summary>
               <div class="faq-body">
                 <p>
-                  Because our standalone Windows installer is not commercially code-signed yet, Windows SmartScreen may ask for confirmation on first run.
-                  Click <strong>More info</strong>, then select <strong>Run anyway</strong>.
+                  We recommend installing from the official <a class="inline-anchor" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">Microsoft Store listing</a> (Product ID <code>9P2STG6ZR2KM</code>) — it is verified by Microsoft and installs cleanly with zero SmartScreen prompts.
                 </p>
                 <p>
-                  You can verify file integrity in PowerShell by confirming the <code>SHA-256</code> hash matches the card on the right:
+                  If you prefer the standalone <code>.exe</code> from GitHub Releases, Windows SmartScreen may ask once because the standalone executable is not separately EV code-signed yet: click <strong>More info</strong> → <strong>Run anyway</strong>, and verify file integrity against the <code>SHA-256</code> hash on the right:
                 </p>
-                <pre class="code-snippet"><code>certutil -hashfile Bizora-Video-Studio-Setup-0.1.0.exe SHA256</code></pre>
+                <pre class="code-snippet"><code>certutil -hashfile Bizora-Video-Studio-Setup-0.8.3.exe SHA256</code></pre>
               </div>
             </details>
 
@@ -513,6 +649,23 @@
     </section>
 
     <!-- Bottom Conversion CTA -->
+    <!-- discovery:start -->
+    <section class="container topics" id="features">
+      <h2>Explore video tools</h2>
+      <ul><li><a href="./features/ai-film-recap/"><h3>AI film recaps for Windows</h3><p>Turn selected episodes into a narrated film recap. Review scene summaries, balance the soundtrack and export a landscape or vertical MP4.</p></a></li>
+        <li><a href="./features/ai-comic-recap/"><h3>AI comic and manga recap videos</h3><p>Build a narrated recap from a comic, manga or novel. Select chapters, check dialogue order and time each panel to the voice track.</p></a></li>
+        <li><a href="./features/ai-video-dubbing/"><h3>AI video translation and dubbing</h3><p>Extract dialogue, compare translations with the original lines and preview Vietnamese dubbing one cue at a time before exporting a video.</p></a></li>
+        <li><a href="./features/ai-affiliate-video/"><h3>AI affiliate videos for TikTok and Reels</h3><p>Turn product photos into a multi-scene vertical video. Write a short demonstration, check visual consistency and export an MP4 with narration.</p></a></li>
+        <li><a href="./features/ai-animation/"><h3>Make an animated short with AI</h3><p>Break a script into scenes, choose an animation style and keep characters consistent as you assemble an animated short on Windows.</p></a></li>
+        <li><a href="./features/ai-music-video/"><h3>AI songwriting and music videos</h3><p>Develop lyrics, choose a vocal direction and edit a music video around the beat. Preview the song before assembling the final visuals.</p></a></li></ul>
+    </section>
+    <section class="container topics" id="learn">
+      <h2>Video editing guides</h2>
+      <ul><li><a href="./guides/vertical-or-landscape/"><h3>When to use 9:16 or 16:9 video</h3><p>A shot that works on YouTube can lose its subject in a Reel. Check three representative frames before exporting the whole project.</p></a></li>
+        <li><a href="./guides/fix-dubbing-sync/"><h3>How to fix dubbed audio that drifts out of sync</h3><p>Separate a constant timing offset from a single overlong translation. Three listening points will help you choose what to fix.</p></a></li></ul>
+    </section>
+    <!-- discovery:end -->
+
     <section class="final-cta">
       <div class="final-cta-glow" aria-hidden="true"></div>
       <div class="container final-cta-inner" data-reveal>
@@ -520,18 +673,19 @@
         <p>Download Bizora Video Studio for Windows 64-bit and streamline your AI video workflow from script to final publish today.</p>
 
         <div class="final-cta-actions">
-          <a id="cta-download-btn" class="shiny-cta" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">
+          <a id="cta-store-btn" class="shiny-cta" href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">
             <span class="shiny-cta-inner">
-              <bizora-icon name="download" size="16"></bizora-icon>
-              <span>Download Now</span>
-              <span id="cta-download-ver" class="btn-ver">v0.1.0</span>
-              <bizora-icon name="arrow-right" size="15" class="cta-arrow"></bizora-icon>
+              <bizora-icon name="microsoft" size="16"></bizora-icon>
+              <span>Get on Microsoft Store</span>
+              <span class="btn-ver">Official</span>
+              <bizora-icon name="external-link" size="14" class="cta-arrow"></bizora-icon>
             </span>
           </a>
 
-          <a class="btn-noir-secondary" href="#verify">
-            <bizora-icon name="shield-check" size="16"></bizora-icon>
-            <span>Verify SHA-256</span>
+          <a id="cta-download-btn" class="btn-noir-secondary" href="https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/latest">
+            <bizora-icon name="download" size="16"></bizora-icon>
+            <span>Download .exe</span>
+            <span id="cta-download-ver" class="btn-ver">v0.8.3</span>
           </a>
         </div>
       </div>
@@ -553,6 +707,7 @@
       <div class="footer-col">
         <h4>Product</h4>
         <ul>
+          <li><a href="#learn">Editing guides</a></li>
           <li><a href="#interface">Live Interface</a></li>
           <li><a href="#showcase">Sample Outputs</a></li>
           <li><a href="#install">Install &amp; SHA-256</a></li>
@@ -563,6 +718,7 @@
       <div class="footer-col">
         <h4>Distribution &amp; Legal</h4>
         <ul>
+          <li><a href="https://apps.microsoft.com/detail/9p2stg6zr2km" target="_blank" rel="noopener noreferrer">Microsoft Store (9P2STG6ZR2KM)</a></li>
           <li><a href="#pricing">Credit Pricing</a></li>
           <li><a href="./terms/">Terms of Service</a></li>
           <li><a href="./refund/">Credit &amp; Refund Policy</a></li>
@@ -579,9 +735,10 @@
     </div>
 
     <div class="container footer-bottom">
-      <p>&copy; 2026 Bizora Video Studio · Official Windows Distribution</p>
+      <p>&copy; 2026 Bizora Video Studio · Verified on Microsoft Store (9P2STG6ZR2KM)</p>
       <div class="footer-bottom-links">
         <a href="#top">Back to top</a>
+        <a href="#trust">Trust</a>
         <a href="#pricing">Pricing</a>
         <a href="./terms/">Terms</a>
         <a href="./refund/">Refunds</a>
@@ -591,6 +748,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20261201a" defer></script>
+  <script src="./app.js?v=20261218b" defer></script>
 </body>
 </html>
