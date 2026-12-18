@@ -2491,10 +2491,26 @@
     '#kiem-tra-tep': '#verify'
   });
 
-  function initLegacyHashRedirect() {
+  function initSectionNavigation() {
     if (typeof window === 'undefined') return;
+    const verify = document.getElementById('verify');
+    const showVerification = () => {
+      if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+      verify.focus({ preventScroll: true });
+      verify.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'auto' });
+    };
+    if (verify) {
+      for (const link of document.querySelectorAll('a[href="#verify"]')) {
+        link.addEventListener('click', event => {
+          if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          showVerification();
+        });
+      }
+    }
     const syncHash = () => {
       const nextHash = LEGACY_HASH_ALIASES[window.location.hash];
+      if (verify && (location.hash === '#verify' || nextHash === '#verify')) return showVerification();
       if (!nextHash) return;
       const target = document.getElementById(nextHash.slice(1));
       history.replaceState(null, '', nextHash);
@@ -2563,7 +2579,7 @@
   }
 
   initSiteMeasurement();
-  initLegacyHashRedirect();
+  initSectionNavigation();
   initTopbarScrollState();
   initImpactBandVideo();
   initLuxuryInteractions();
