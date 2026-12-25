@@ -1,17 +1,25 @@
 {
-  "generatedAt": "2026-12-14T20:54:30.091Z",
+  "generatedAt": "2026-12-25T12:19:26.586Z",
   "releases": [
+    {
+      "tag": "v0.8.4",
+      "version": "0.8.4",
+      "title": "0.8.4",
+      "publishedAt": "2026-12-25T12:18:55Z",
+      "size": 268853368,
+      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.8.4/Bizora-Video-Studio-Setup-0.8.4.exe",
+      "assetName": "Bizora-Video-Studio-Setup-0.8.4.exe",
+      "sha256": "94b69b74667a9efd00374ca06c05726366766e35652c0830cf6afacb58a8c295",
+      "notes": "",
+      "isLatest": true
+    },
     {
       "tag": "v0.8.3",
       "version": "0.8.3",
       "title": "0.8.3",
       "publishedAt": "2026-12-14T20:53:56Z",
-      "size": 266253917,
-      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.8.3/Bizora-Video-Studio-Setup-0.8.3.exe",
-      "assetName": "Bizora-Video-Studio-Setup-0.8.3.exe",
-      "sha256": "a574454daf7a65f79832adc2c2f0aaf2d7f3c6e8cff3f7cd9bb302eddbd35cfe",
       "notes": "",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "tag": "v0.8.2",
@@ -66,14 +74,6 @@
       "version": "0.7.1",
       "title": "0.7.1",
       "publishedAt": "2026-12-03T16:30:45Z",
-      "notes": "",
-      "isLatest": false
-    },
-    {
-      "tag": "v0.7.0",
-      "version": "0.7.0",
-      "title": "0.7.0",
-      "publishedAt": "2026-12-03T14:30:01Z",
       "notes": "",
       "isLatest": false
     }
