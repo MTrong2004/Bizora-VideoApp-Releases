@@ -1,17 +1,25 @@
 {
-  "generatedAt": "2026-12-25T12:19:43.774Z",
+  "generatedAt": "2026-12-27T17:15:28.692Z",
   "releases": [
+    {
+      "tag": "v0.8.5",
+      "version": "0.8.5",
+      "title": "0.8.5",
+      "publishedAt": "2026-12-27T17:15:16Z",
+      "size": 269759712,
+      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.8.5/Bizora-Video-Studio-Setup-0.8.5.exe",
+      "assetName": "Bizora-Video-Studio-Setup-0.8.5.exe",
+      "sha256": "0206c53e096519d46a848c113094c47e21641e5f6d7679fb63f50eee69f40686",
+      "notes": "",
+      "isLatest": true
+    },
     {
       "tag": "v0.8.4",
       "version": "0.8.4",
       "title": "0.8.4",
       "publishedAt": "2026-12-25T12:18:55Z",
-      "size": 268853368,
-      "downloadUrl": "https://github.com/MTrong2004/Bizora-VideoApp-Releases/releases/download/v0.8.4/Bizora-Video-Studio-Setup-0.8.4.exe",
-      "assetName": "Bizora-Video-Studio-Setup-0.8.4.exe",
-      "sha256": "94b69b74667a9efd00374ca06c05726366766e35652c0830cf6afacb58a8c295",
       "notes": "",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "tag": "v0.8.3",
@@ -67,14 +75,6 @@
       "title": "0.7.2",
       "publishedAt": "2026-12-03T22:06:44Z",
       "notes": "Cập nhật bước xác nhận đăng YouTube, bổ sung liên kết pháp lý khi kết nối Facebook và điều chỉnh báo cáo YouTube theo phạm vi quyền đăng video.",
-      "isLatest": false
-    },
-    {
-      "tag": "v0.7.1",
-      "version": "0.7.1",
-      "title": "0.7.1",
-      "publishedAt": "2026-12-03T16:30:45Z",
-      "notes": "",
       "isLatest": false
     }
   ]
